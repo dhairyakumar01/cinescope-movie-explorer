@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Genre Movies | CineScope</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <link
+        rel="stylesheet"
+        href="movie_explorer.css/movie_explorer_mainpage.css"
+    >
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="navbar__inner">
+            <a
+                class="brand"
+                href="movie-explorer_mainpage.html"
+                aria-label="CineScope home"
+            >
+                <span class="brand__mark">C</span>
+                <span>Cine<span>Scope</span></span>
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <section class="content-section section page-shell">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-kicker">
+                        EXPLORE THE CATALOGUE
+                    </span>
+
+                    <h1 id="genre-title">Genre Movies</h1>
+
+                    <p id="genre-description">
+                        Discover movies by genre.
+                    </p>
+                </div>
+
+                <a
+                    class="section-link"
+                    href="movie-explorer_mainpage.html"
+                >
+                    Home <span>↗</span>
+                </a>
+            </div>
+
+            <p id="genre-loading" role="status">
+                Loading movies...
+            </p>
+
+            <p id="genre-error" role="alert" hidden></p>
+
+            <div
+                class="movies-grid"
+                id="genre-movie-grid"
+            ></div>
+
+        </section>
+    </main>
+
+    <script
+        type="module"
+        src="movie-explorer.js/genre-page.js"
+    ></script>
+</body>
+</html>
